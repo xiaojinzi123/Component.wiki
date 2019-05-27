@@ -60,7 +60,7 @@ public class Component1TestAct extends AppCompatActivity{
       )
       public static void createIntent(RouterRequest request) {
             Intent intent = new Intent(request.getRawContext(), Component1TestAct.class);
-            request.getRawContext().startActivity(intent);
+            return intent;
       }
 }
 ```
@@ -74,22 +74,11 @@ public class Component1TestAct extends AppCompatActivity{
 * @return
 */
 @RouterAnno(host = ModuleConfig.System.NAME, value = ModuleConfig.System.SYSTEM_APP_DETAIL)
-    public static void appDetail(@NonNull RouterRequest request) {
+    public static Intent appDetail(@NonNull RouterRequest request) {
         Activity act = request.getActivity();
         Intent intent = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
         intent.setData(Uri.parse("package:" + request.getRawContext().getPackageName()));
-        if (request.requestCode == null) {
-            if (act == null) {
-                request.fragment.startActivity(intent);
-            }else {
-                act.startActivity(intent);
-            }
-        } else {
-            if (act == null) {
-                request.fragment.startActivityForResult(intent, request.requestCode);
-            }else {
-                act.startActivityForResult(intent, request.requestCode);
-        }
+        return intent;
     }
 }
 ```
