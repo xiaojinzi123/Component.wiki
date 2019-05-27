@@ -89,7 +89,7 @@ public class Component1TestAct extends AppCompatActivity{
 
 - 可以囊括所有的第三方界面和系统的界面到路由表中,这样子跳转到系统或者第三方的界面的就可以使用组件化带来的优势,并且可以使用各种拦截器,尤其是页面拦截器([解释](https://github.com/xiaojinzi123/Component/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A#%E9%A1%B5%E9%9D%A2%E6%8B%A6%E6%88%AA%E5%99%A8))
 - 自定义 `Intent` 和 自定义跳转你都可以拿到 `Intent` 做一些操作,这是一些组件化方案不能够的,<br/>
-在使用路由跳转的 `intentConsumer` 方法也可以拿到 `Intent`,不包括自定义跳转,自定义 `Intent` 或者标记到 `Activity` 都可以的
+在使用路由跳转的 `intentConsumer` 方法也可以拿到 `Intent`
 
 
 
