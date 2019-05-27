@@ -1,1 +1,1 @@
-Welcome to the Component wiki!
+ > 欢迎您来访问组件化文档 `Wiki`,在这里你将看到对组件化的一个全面的介绍.如果看完还有不懂的,请 `issue` 我.
