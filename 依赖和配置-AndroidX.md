@@ -1,10 +1,16 @@
+## 特殊说明
+
+- `app` **模块在项目中既是一个壳工程也是一个业务模块.这点务必注意**
+- `App` **会包含其他所有的业务模块**
+- **而一般工程中会有一个 "BaseModule" 的基础业务模块,每一个业务模块都会依赖 "BaseModule"**
+
 ## 依赖
 
 ![](https://img.shields.io/github/release/xiaojinzi123/Component.svg?label=LastVersion&color=%233fcd12)
 
 **下面所有的 `<version>` 请替换成最新的版本号,不包含`v` <br/> 比如上面最新的为 `v1.0`,那么版本号就是 `1.0`** 
 
-在主工程的 build.gradle 中添加 maven 地址：
+在 `(工程)Project` 级别的 build.gradle 中添加 maven 地址：
 
 ```
 maven { url 'https://jitpack.io' }
@@ -21,50 +27,21 @@ api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
 ```
 **rx版本可以轻易的让你的路由和服务发现功能结合RxJava,引用 rx 库请自行在项目依赖 RxJava2**
 
-## 在壳工程 `App` 初始化
+## 配置每一个业务组件(包括`app`)
 
-```java
-ComponentConfig.init(this,true);
-```
-
-如果依赖了 `Rx` 版本的实现,再增加以下的代码 
-```java
-RxRouter.tryErrorCatch(); 
-// 这个可以帮助你在路由拿目标界面数据的时候或者整个路由过程中出现的异常可以被忽略,Rxjava2 的错误默认不处理会崩溃哒！！！
-```
-
-**在壳工程 `App` 注册业务模块**
-
-**这些字符串不是随便写的,是每一个业务模块在build.gradle文件中配置的,如何配置下文会说到**
-
-```java
-// 这些字符串由于会经常用到,所以一般会在 ModuleBase(基础业务库) 中维护一个常量类,每个地方使用常量的方式使用
-ModuleManager.getInstance().registerArr("component1","component2","user","help");
-```
-
-```
-if (BuildConfig.DEBUG) {
-      // 框架还带有检查重复的路由和重复的拦截器等功能,强烈建议在 `debug` 的时候开启它
-      ModuleManager.getInstance().check();
-}
-```
-
-## 每一个业务组件的配置
-
-- 配置 业务组件的 Host 名称
+### 配置每一个业务组件的 Host 名称
 
 ![image.png](https://i.loli.net/2018/12/06/5c08e291917e4.jpg)
+<br/>图中的 `component1` 换成你模块的名字
 
-- 编写业务组件的 Application,继承 IComponentApplication 接口实现创建和销毁的逻辑
-	- 创建一个Application 实现 IComponentApplication接口,并且使用 @ModuleApp() 标记
-	- 在创建和销毁方法中注册(反注册)自己的路由表,暴露(不暴露)自己的功能给其他的业务组件
+### 配置每一个模块的 `模块Application`
 
-
-**每一个业务模块必须要有这个XXXApplication类,并且实现了IComponentApplication,否则这个业务模块将不会起任何作用**
+**每一个业务模块必须创建一个 `XXXApplication` 类,并且实现了 `IComponentApplication` ,否则这个业务模块永远加载不到**
 
 ```java
 @ModuleAppAnno()
-public class Component1Application implements IComponentApplication {
+// xxx 替换成你模块的名字
+public class XxxApplication implements IComponentApplication {
     @Override
     public void onCreate(@NonNull final Application app) {
         // 你可以做一些当前业务模块的一些初始化
@@ -77,10 +54,25 @@ public class Component1Application implements IComponentApplication {
 }
 ```
 
-- 在各个业务组件中添加注解驱动器
+### 每个业务组件中添加注解驱动器
 
 ```java
 annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
+// 如果是 kotlin 模块请使用如下的代码
+// kapt "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
 ```
 
-这个会生成各个业务组件的 Application 管理类、路由表、拦截器表和服务表
+## 壳工程 `App` 的 `Application` 配置如下
+
+```java
+// 初始化
+ComponentConfig.init(this, BuildConfig.DEBUG);
+// 如果你依赖了 rx 版本,需要配置这句代码,否则删除这句
+RxRouter.tryErrorCatch(); 
+// 注册其他业务模块,注册的字符串是上面各个业务模块配置在 build.gradle 中的 HOST
+ModuleManager.getInstance().registerArr("component1","component2","user","help");
+if (BuildConfig.DEBUG) {
+      // 框架还带有检查重复的路由和重复的拦截器等功能,在 `debug` 的时候开启它
+      ModuleManager.getInstance().check();
+}
+```
