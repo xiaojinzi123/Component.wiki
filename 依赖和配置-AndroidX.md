@@ -76,3 +76,11 @@ if (BuildConfig.DEBUG) {
       ModuleManager.getInstance().check();
 }
 ```
+
+## 混淆配置
+
+```
+-dontwarn com.xiaojinzi.component.**
+-keep class com.xiaojinzi.component.** {*;}
+-keep interface com.xiaojinzi.component.** {*;}
+```
