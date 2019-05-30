@@ -34,25 +34,9 @@ api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
 ![image.png](https://i.loli.net/2018/12/06/5c08e291917e4.jpg)
 <br/>图中的 `component1` 换成你模块的名字
 
-### 配置每一个模块的 `模块Application`
+### 可选的配置生命周期类
 
-**每一个业务模块必须创建一个 `XXXApplication` 类,并且实现了 `IComponentApplication` ,否则这个业务模块永远加载不到**
-
-```java
-@ModuleAppAnno()
-// xxx 替换成你模块的名字
-public class XxxApplication implements IComponentApplication {
-    @Override
-    public void onCreate(@NonNull final Application app) {
-        // 你可以做一些当前业务模块的一些初始化
-    }
-
-    @Override
-    public void onDestory() {
-        // 你可以销毁有关当前业务模块的东西
-    }
-}
-```
+[点我配置,您也可以跳过本步骤](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
 
 ### 每个业务组件中添加注解驱动器
 
