@@ -7,9 +7,12 @@
 ```
 @RouterAnno(
         host = "component1",
-        value = "test",
+        path = "test",
+        // 拦截器的 class 数组
         interceptors = {Component1Interceptor1.class, Component1Interceptor2.class},
+        // 拦截器的名称数组
         interceptorNames = "user.login",
+        // 将来的版本中会计划用于生成文档
         desc = "业务组件1的测试界面"
 )
 ```
@@ -23,7 +26,7 @@
 ```java
 @RouterAnno(
         host = "component1",
-        value = "test",
+        path = "test",
         interceptors = {Component1Interceptor1.class, Component1Interceptor2.class},
         interceptorNames = "user.login",
         desc = "业务组件1的测试界面"
@@ -62,7 +65,7 @@ public class Component1TestAct extends AppCompatActivity{
 */
 @RouterAnno(
       host = ModuleConfig.System.NAME, 
-      value = ModuleConfig.System.SYSTEM_APP_DETAIL
+      path = ModuleConfig.System.SYSTEM_APP_DETAIL
 )
 public static Intent appDetail(@NonNull RouterRequest request) {
         Activity act = request.getActivity();
