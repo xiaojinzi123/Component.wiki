@@ -62,7 +62,7 @@ annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<versi
 
 ```java
 // 初始化
-ComponentConfig.init(this, BuildConfig.DEBUG);
+Component.init(this, BuildConfig.DEBUG);
 // 如果你依赖了 rx 版本,需要配置这句代码,否则删除这句
 RxRouter.tryErrorCatch(); 
 // 注册其他业务模块,注册的字符串是上面各个业务模块配置在 build.gradle 中的 HOST
