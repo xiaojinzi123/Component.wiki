@@ -1,7 +1,7 @@
 ## 视频讲解
 
-[youtube资源](https://youtu.be/21F7CnZI38Y)
-[bilibili资源](https://www.bilibili.com/video/av54974120)
+- [youtube资源](https://youtu.be/sH1vbjAahkA)
+- [bilibili资源](https://www.bilibili.com/video/av54974120)
 
 ## 特殊说明
 
