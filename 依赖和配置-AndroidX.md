@@ -31,8 +31,20 @@ api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
 
 ### 配置每一个业务组件的 Host 名称
 
-![image.png](https://i.loli.net/2018/12/06/5c08e291917e4.jpg)
-<br/>图中的 `component1` 换成你模块的名字
+下面配置的 `HOST` 的值可以是随便的一个名字,你只要保证每一个 `Module` 的名称是唯一的就可以了.<br/>
+不一定和 `Module` 名称一样 
+
+```
+defaultConfig {
+        ......
+        javaCompileOptions {
+            annotationProcessorOptions {
+                // 配置业务模块的模块名称
+                arguments = ["HOST": "这里替换成你起的模块名"]
+            }
+        }
+    }
+```
 
 ### 可选的配置生命周期类
 
