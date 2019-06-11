@@ -1,7 +1,7 @@
 ## 视频讲解
 
-[youtube资源](https://youtu.be/NYfScq6BhDY)
-[bilibili资源](https://www.bilibili.com/video/av55297270/)
+- [youtube资源](https://youtu.be/NYfScq6BhDY)
+- [bilibili资源](https://www.bilibili.com/video/av55297270/)
 
 ## RouterAnno
 
