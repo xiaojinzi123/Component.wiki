@@ -87,4 +87,5 @@ if (BuildConfig.DEBUG) {
 -keep interface com.xiaojinzi.component.** {*;}
 -keep class * implements com.xiaojinzi.component.impl.RouterInterceptor{*;}
 -keep class * implements com.xiaojinzi.component.application.IComponentApplication{*;}
+-keep class * implements com.xiaojinzi.component.support.Inject{*;}
 ```
