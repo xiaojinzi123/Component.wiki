@@ -23,7 +23,7 @@ public class InfoAct extends AppCompatActivity {
 // ......
 }
 
-## 第一个跳转 First Routering
+## First Routering
 
 More usage please see  [Code routering](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E4%BD%BF%E7%94%A8%E4%BB%A3%E7%A0%81%E8%B7%B3%E8%BD%AC) or [Api routering](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E6%8E%A5%E5%8F%A3%E8%B7%AF%E7%94%B1%E7%9A%84%E6%96%B9%E5%BC%8F)
 
@@ -41,4 +41,3 @@ Router.with(context)
 - reason3：the name  you [register in applicaiton](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E5%A3%B3%E5%B7%A5%E7%A8%8B-app-%E7%9A%84-application-%E9%85%8D%E7%BD%AE%E5%A6%82%E4%B8%8B) is different from you [config in `build.gradle`](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E9%85%8D%E7%BD%AE%E6%AF%8F%E4%B8%80%E4%B8%AA%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84-host-%E5%90%8D%E7%A7%B0) of your module
 - reason4：the host and path you used is different from target Activity's host and path 
 - reason5：you can look for the reason in  `Logcat` , `Component` will output error info at `Debug` level.
-
