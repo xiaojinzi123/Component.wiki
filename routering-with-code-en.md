@@ -163,7 +163,7 @@ Completable completable = RxRouter.with(this)
 completable.subscribe();
 ```
 
-`rx` 库只是基于基础包支持了 `RxJava2`,所以上述的方式都能转化成为 `Observable` 的方式,具体看下面的演示吧
+`rx` lib base on `basic lib` and support `Rxjava` 
 
 #### Get `ActivityResult`
 
