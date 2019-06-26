@@ -8,8 +8,8 @@
 
 ## Config
 
-If you use `Androidx`, please see  [Dependence and Config AndroidX_en](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config-AndroidX_en)
-Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE)
+If you use `Androidx`, please see  [Dependence and Config AndroidX](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config-AndroidX)
+Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config)
 
 ## Use Annotation to mark Activity
 
