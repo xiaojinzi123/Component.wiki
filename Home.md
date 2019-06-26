@@ -25,7 +25,7 @@ public class InfoAct extends AppCompatActivity {
 
 ## First Routering
 
-More usage please see  [Code routering](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E4%BD%BF%E7%94%A8%E4%BB%A3%E7%A0%81%E8%B7%B3%E8%BD%AC) or [Api routering](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E6%8E%A5%E5%8F%A3%E8%B7%AF%E7%94%B1%E7%9A%84%E6%96%B9%E5%BC%8F)
+More usage please see  [code routering](https://github.com/xiaojinzi123/Component/wiki/routering-with-code) or [api routering](https://github.com/xiaojinzi123/Component/wiki/routering-api)
 
 ```java
 Router.with(context)
