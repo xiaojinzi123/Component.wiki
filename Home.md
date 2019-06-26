@@ -13,7 +13,7 @@ Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi12
 
 ## Use Annotation to mark Activity
 
-进阶配置请查看 [RouterAnno注解](https://github.com/xiaojinzi123/Component/wiki/RouterAnno%E6%B3%A8%E8%A7%A3)
+进阶配置请查看 [RouterAnno注解](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-Anntation)
 
 @RouterAnno(
         host = "app",
