@@ -13,7 +13,7 @@ Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi12
 
 ## Use Annotation to mark Activity
 
-进阶配置请查看 [RouterAnno注解](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-Anntation)
+进阶配置请查看 [RouterAnno Annotation](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-Anntation)
 
 @RouterAnno(
         host = "app",
@@ -36,8 +36,8 @@ Router.with(context)
 
 ## Routering fail?
 
-- reason1：you forget to add Annotation Processor, please see [配置注解驱动器](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E6%AF%8F%E4%B8%AA%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%B3%A8%E8%A7%A3%E9%A9%B1%E5%8A%A8%E5%99%A8)
-- reason2：you forget to register other business Modules, please see  [App中加载对应的模块](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E5%A3%B3%E5%B7%A5%E7%A8%8B-app-%E7%9A%84-application-%E9%85%8D%E7%BD%AE%E5%A6%82%E4%B8%8B)
-- reason3：the name  you [register in applicaiton](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E5%A3%B3%E5%B7%A5%E7%A8%8B-app-%E7%9A%84-application-%E9%85%8D%E7%BD%AE%E5%A6%82%E4%B8%8B) is different from you [config in `build.gradle`](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE#%E9%85%8D%E7%BD%AE%E6%AF%8F%E4%B8%80%E4%B8%AA%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84-host-%E5%90%8D%E7%A7%B0) of your module
+- reason1：you forget to add Annotation Processor, please see [config annotation processor](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#config-the-host-name-of-business-module)
+- reason2：you forget to register other business Modules, please see  [app register other module](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#application-config-in-shell-moduleapp)
+- reason3：the name  you [register in applicaiton](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#application-config-in-shell-moduleapp) is different from you [config in `build.gradle`](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#config-the-host-name-of-business-module) of your module
 - reason4：the host and path you used is different from target Activity's host and path 
 - reason5：you can look for the reason in  `Logcat` , `Component` will output error info at `Debug` level.
