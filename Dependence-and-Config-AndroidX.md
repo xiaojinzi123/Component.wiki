@@ -57,7 +57,7 @@ defaultConfig {
 
 ### Lifecycle of business Module(optional)
 
-[点我配置,您也可以跳过本步骤](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
+[click here to config](https://github.com/xiaojinzi123/Component/wiki/The-lifecycle-of-business-module)
 
 ### Add Annotation Processor to every business Module
 
@@ -74,7 +74,6 @@ annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<versi
 Component.init(this, BuildConfig.DEBUG);
 // if you use rx version,need this line,otherwise delete this line
 RxErrorIgnoreUtil.ignoreError(); 
-// 注册其他业务模块,注册的字符串是上面各个业务模块配置在 build.gradle 中的 HOST
 // register other business Modules
 ModuleManager.getInstance().registerArr("component1","component2",......);
 if (BuildConfig.DEBUG) {
