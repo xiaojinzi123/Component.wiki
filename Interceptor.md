@@ -21,8 +21,6 @@ Router.with(this)
   	.navigate()
 ```
 
-比如在一个目标界面使用,这种把拦截器在目标界面使用称之为页面拦截器
-
 Be used in `@RouterAnno` Annotation. This interceptor is called `page interceptor`
 
 ```java
@@ -44,7 +42,7 @@ How to use：Global Interceptor need use `@GlobalInterceptorAnno(priority = 4)` 
 
 Global Interceptor will be sorted by attr priority. The higher the value, the greater the priority
 
-**Usage scenarios：**  比如您需要对所有的路由做处理、做分析等等
+**Usage scenarios：
 
 - such as you need to hook all router request
 - such as you need to analyze every router request
