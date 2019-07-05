@@ -15,23 +15,22 @@ Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi12
 
 进阶配置请查看 [RouterAnno Annotation](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-Anntation)
 
+```
 @RouterAnno(
-        host = "app",
+        host = "app", //  host 可省略,如果省略将采用 build.gradle 文件中配置的 host
         path = "info"
 )
 public class InfoAct extends AppCompatActivity {
 // ......
 }
+```
 
 ## First Routering
 
 More usage please see  [code routering](https://github.com/xiaojinzi123/Component/wiki/routering-with-code) or [api routering](https://github.com/xiaojinzi123/Component/wiki/routering-api)
 
 ```java
-Router.with(context)
-      .host("app")
-      .path("info")
-      .navigate();
+Router.with(context).hostAndPath("app/info").navigate();
 ```
 
 ## Routering fail?
