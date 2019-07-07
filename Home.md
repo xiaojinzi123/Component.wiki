@@ -30,7 +30,7 @@ public class InfoAct extends AppCompatActivity {
 More usage please see  [code routering](https://github.com/xiaojinzi123/Component/wiki/routering-with-code) or [api routering](https://github.com/xiaojinzi123/Component/wiki/routering-api)
 
 ```java
-Router.with(context).hostAndPath("app/info").navigate();
+Router.with().hostAndPath("app/info").navigate();
 ```
 
 ## Routering fail?
