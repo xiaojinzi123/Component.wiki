@@ -20,7 +20,8 @@
         desc = "业务组件1的测试界面"
 )
 ```
-- `host` 表示模块,`value`表示`path`,
+- `host` 表示模块, `host` 可省略,如果省略,默认使用当前模块的 `build.gradle` 中配置的 `host`
+- `value`表示`path`,
 - `interceptors`和`interceptorNames`表示页面拦截器,详情见[解释](https://github.com/xiaojinzi123/Component/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A#%E9%A1%B5%E9%9D%A2%E6%8B%A6%E6%88%AA%E5%99%A8),两者的区别就是一个是填写Class属性,另一种填写的是一个字符串
 - `desc` 表示描述,但是目前没用
 
@@ -29,7 +30,7 @@
 
 ```java
 @RouterAnno(
-        host = "component1",
+        host = "component1", // host 可省略不写
         path = "test",
         interceptors = {Component1Interceptor1.class, Component1Interceptor2.class},
         interceptorNames = "user.login",
