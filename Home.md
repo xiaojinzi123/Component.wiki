@@ -1,3 +1,5 @@
+[中文版](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%BB%E9%A1%B5)
+
 ## Foreword
 
 > Welcome to `Component` Wiki, Here you will get more infomation aboat `Component`.
