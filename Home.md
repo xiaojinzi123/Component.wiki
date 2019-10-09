@@ -35,6 +35,36 @@ More usage please see  [code routering](https://github.com/xiaojinzi123/Componen
 Router.with().hostAndPath("app/info").navigate();
 ```
 
+## Note!
+
+if you finish current `Activity` after start another `Activity`
+
+**Correct usage**
+```
+Intent intent = new Intent(this, XXXActivity.class);
+startActivity(intent);
+finish();
+```
+
+**Misuse**
+```
+Router.with()
+      .hostAndpath("user/userCenter")
+      .navigate();
+finish();
+```
+
+**Correct usage**
+```
+Router.with()
+      .hostAndpath("user/userCenter")
+      .afterxxxAction(() -> {
+            finish();
+      })
+      .navigate();
+finish();
+```
+
 ## Routering fail?
 
 - reason1：you forget to add Annotation Processor, please see [config annotation processor](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#config-the-host-name-of-business-module)
