@@ -15,7 +15,7 @@
 | 支持 `RxJava`                                    | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | Idea Plugin                                      | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | Idea Plugin 支持 kotlin                          | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
-| 各方面兼容性                                     | 可以看 issue 有少数的兼容性问题<br/>虽然少,但是出现会让用户束手无措 |                          几乎 100%                           |
+| 各方面兼容性                                     | 可以看 issue 有少数的兼容性问题<br/>虽然少,但是出现会让用户束手无措 |                          100%                           |
 | 支持目标界面属性注入                             | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 支持获取 `Fragment`                              | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 支持降级                                         | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> <br/>通过全局拦截器支持 |
