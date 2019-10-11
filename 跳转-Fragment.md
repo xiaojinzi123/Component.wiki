@@ -48,3 +48,25 @@ public class Test2Fragment extends Fragment {
 Fragment fragment = Router.with("testFragment").navigate();
 // 你拿到这个 Fragment 就可以为所欲为了
 ```
+
+如果你依赖的是 rx 版本的, 那么你可以如下使用 
+
+```
+RxRouter.with("test1Fragment")
+        .call()
+        .subscribe(fragment -> {
+            // 拿到 Fragment
+        });
+```
+
+产生的错误框架自动帮您忽略了, 如果你想要处理错误, 订阅的时候, 传入错误处理的回调即可, 比如：
+
+```
+Dispose dispose = RxRouter.with("test1Fragment")
+        .call()
+        .subscribe(fragment -> {
+            // 拿到 Fragment
+        }, throwable -> {
+            // 处理错误
+        });
+```
