@@ -40,5 +40,9 @@ public class Test2Fragment extends Fragment {
 ### 获取目标 `Fragment`
 
 ```
-Router.with("testFragment").navigate();
+// 注意这个地方可能返回 null 的, 可能有两种情况：
+// 1. 唯一标记你填写错了, 当然这个可以 debug 的时候就可以发现, 没啥问题
+// 2. 对应的模块压根没有加载, 这时候你虽然参数是对的, 但是还是获取不到的
+Fragment fragment = Router.with("testFragment").navigate();
+// 你拿到这个 Fragment 就可以为所欲为了
 ```
