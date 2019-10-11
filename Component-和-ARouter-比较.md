@@ -1,6 +1,7 @@
 | 比较项                                           |                           Arouter                            |                          Component                           |
 | :----------------------------------------------- | :----------------------------------------------------------: | :----------------------------------------------------------: |
 | 业务模块的生命周期                               | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
+| 跳转 Fragment                                    | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 页面拦截器(只针对指定页面有效的拦截器)           | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 路由可手动取消                                   | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 路由自动取消<br/>(界面销毁,会自动取消关联的路由) | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
@@ -15,9 +16,10 @@
 | 支持 `RxJava`                                    | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | Idea Plugin                                      | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | Idea Plugin 支持 kotlin                          | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
-| 各方面兼容性                                     | 可以看 issue 有少数的兼容性问题<br/>虽然少,但是出现会让用户束手无措 |                          100%                           |
+| 各方面兼容性                                     | 可以看 issue 有少数的兼容性问题<br/>虽然少,但是出现会让用户束手无措 |                             100%                             |
 | 支持目标界面属性注入                             | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 支持获取 `Fragment`                              | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 支持降级                                         | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 发现服务                                         | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 支持 `H5`                                        | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /><br/>因为有页面拦截器的支持, `H5` 不需要管目标界面是否需要登录、定位等预处理 |
+
