@@ -78,7 +78,6 @@ public static Intent appDetail(@NonNull RouterRequest request) {
         intent.setData(Uri.parse("package:" + request.getRawContext().getPackageName()));
         return intent;
 }
-}
 ```
 
 ### RouterAnno 总结
