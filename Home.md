@@ -1,73 +1,27 @@
-[中文版](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%BB%E9%A1%B5)
 
-## Foreword
 
-> Welcome to `Component` Wiki, Here you will get more infomation aboat `Component`.
->
-> If you have some questions after reading, please commit your issue.
->
-> Here will describe how to set up project with least code.
+## 中文
 
-## Config
+### 开始使用
 
-If you use `Androidx`, please see  [Dependence and Config AndroidX](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config-AndroidX)
-Not `AndroidX` please see [Dependence and Config](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config)
+- 配置
 
-## Use Annotation to mark Activity
+  - [AndroidX配置](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE-AndroidX)
 
-Advanced Use see [RouterAnno Annotation](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-Anntation)
+  - [非AndroidX配置](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE)
 
-```
-@RouterAnno(
-        host = "app", //  host is optional, default host is the value which you config in build.gralde
-        path = "info"
-)
-public class InfoAct extends AppCompatActivity {
-// ......
-}
-```
+- 最简单的 [Hello World](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%BB%E9%A1%B5)
 
-## First Routering
+- 注解的使用
+  -  `RouterAnno`[使用](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-%E6%B3%A8%E8%A7%A3)
 
-More usage please see  [code routering](https://github.com/xiaojinzi123/Component/wiki/routering-with-code) or [api routering](https://github.com/xiaojinzi123/Component/wiki/routering-api)
+- 跳转 `Fragment` [用法](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-Fragment)
 
-```java
-Router.with().hostAndPath("app/info").forward();
-```
+- 拦截器[用法和解释](https://github.com/xiaojinzi123/Component/wiki/%E6%8B%A6%E6%88%AA%E5%99%A8)
 
-## Note!
+- 服务发现)[使用](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%A8%E6%A8%A1%E5%9D%97%E6%9C%8D%E5%8A%A1%E8%B0%83%E7%94%A8)
+- 跳转
+  - [普通跳转](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E4%BD%BF%E7%94%A8%E4%BB%A3%E7%A0%81%E8%B7%B3%E8%BD%AC)
+  - RouterApi [跳转](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E6%8E%A5%E5%8F%A3%E8%B7%AF%E7%94%B1%E7%9A%84%E6%96%B9%E5%BC%8F). 
 
-if you finish current `Activity` after start another `Activity`
-
-**Correct usage**
-```
-Intent intent = new Intent(this, XXXActivity.class);
-startActivity(intent);
-finish();
-```
-
-**Misuse**
-```
-Router.with()
-      .hostAndpath("user/userCenter")
-      .forward();
-finish();
-```
-
-**Correct usage**
-```
-Router.with()
-      .hostAndpath("user/userCenter")
-      .afterxxxAction(() -> {
-            finish();
-      })
-      .forward();
-```
-
-## Routering fail?
-
-- reason1：you forget to add Annotation Processor, please see [config annotation processor](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#config-the-host-name-of-business-module)
-- reason2：you forget to register other business Modules, please see  [app register other module](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#application-config-in-shell-moduleapp)
-- reason3：the name  you [register in applicaiton](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#application-config-in-shell-moduleapp) is different from you [config in `build.gradle`](https://github.com/xiaojinzi123/Component/wiki/Dependence-and-Config#config-the-host-name-of-business-module) of your module
-- reason4：the host and path you used is different from target Activity's host and path 
-- reason5：you can look for the reason in  `Logcat` , `Component` will output error info at `Debug` level.
+- [常见问题](https://github.com/xiaojinzi123/Component/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
