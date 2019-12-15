@@ -22,7 +22,7 @@
 Intent intent = Router.newProxyIntentBuilder()
                 .host("user")
                 .path("personCenter")
-  							// 可省略, 省略后默认使用框架自带的无界面的 Activity
+  		// 可省略, 省略后默认使用框架自带的无界面的 Activity
                 .proxyActivity(this.getClass())
                 .buildProxyIntent();
 ```
