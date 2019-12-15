@@ -1,6 +1,7 @@
 | 比较项                                           |                           Arouter                            |                          Component                           |
 | :----------------------------------------------- | :----------------------------------------------------------: | :----------------------------------------------------------: |
 | 业务模块的生命周期                               | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
+| 代理 Intent, 针对事先需要拿到 Intent 的场景       | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 跳转 Fragment                                    | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 页面拦截器(只针对指定页面有效的拦截器)           | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
 | 路由可手动取消                                   | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/error.png" width=26px /> | <img src="https://xiaojinzi.oss-cn-shanghai.aliyuncs.com/blogImages/ok.png" width=32px /> |
