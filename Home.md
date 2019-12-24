@@ -2,9 +2,8 @@
 
 ## 普通跳转的流程示意图
 
-![](https://i.loli.net/2019/12/24/wNe6aL9zfi8VBFS.png)
+<img src="https://i.loli.net/2019/12/24/wNe6aL9zfi8VBFS.png" width="600px" />
 
 ## 跳转拿 `ActivityResult` 的流程示意图
 
-![](https://i.loli.net/2019/12/24/64QLq3OmhBuxSvi.png)
-
+<img src="https://i.loli.net/2019/12/24/64QLq3OmhBuxSvi.png" width="600px" />
