@@ -71,6 +71,9 @@ Component.init(
                 BuildConfig.DEBUG,
                 Config.with(this)
                         .defaultScheme("router")
+                        // 这里表示使用 ASM 字节码技术加载模块, 默认是 false
+                        // 如果是 true 请务必配套使用 Gradle 插件, 下一步就是可选的配置 Gradle 插件
+                        // 如果是 false 请直接略过下一步 Gradle 的配置
                         .optimizeInit(true)
                         .build()
 );
@@ -82,6 +85,23 @@ if (BuildConfig.DEBUG) {
       // 框架还带有检查重复的路由和重复的拦截器等功能,在 `debug` 的时候开启它
       ModuleManager.getInstance().check();
 }
+```
+
+## 可选的 Gradle 插件
+
+如果你上一步 `optimizeInit(true)` 传入的是 true, 
+那么你必须配置此 `Gradle` 插件
+
+在工程级别的 build.gradle 中添加 classpath
+
+```
+classpath "com.github.xiaojinzi123.Component:component-plugin:<version>-androidx"
+```
+
+在壳工程 app 的 builde.gradle 中配置插件 
+
+```
+apply plugin: 'com.xiaojinzi.component.plugin'
 ```
 
 ## 混淆配置
