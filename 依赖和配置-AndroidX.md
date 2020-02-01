@@ -74,7 +74,7 @@ Component.init(
                         // 这里表示使用 ASM 字节码技术加载模块, 默认是 false
                         // 如果是 true 请务必配套使用 Gradle 插件, 下一步就是可选的配置 Gradle 插件
                         // 如果是 false 请直接略过下一步 Gradle 的配置
-                        .optimizeInit(true)
+                        // .optimizeInit(true)
                         .build()
 );
 // 如果你依赖了 rx 版本,需要配置这句代码,否则删除这句
