@@ -1,7 +1,7 @@
 ### 标记一个字段
 
 ```java
-@FieldAutowiredAnno("valueString")
+@AttrValueAutowiredAnno("valueString")
 String valueString;
 ```
 
