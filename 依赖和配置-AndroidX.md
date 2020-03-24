@@ -29,7 +29,7 @@ api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx'
 或者 RxJava2的实现
 ```java
 api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
-api io.reactivex.rxjava2:rxjava:<x.x.x> // <x.x.x> 是你想用的 RxJava2 的版本号
+api io.reactivex.rxjava2:rxjava:<2.x.x> // <2.x.x> 是你想用的 RxJava2 的版本号
 ```
 **rx版本可以轻易的让你的路由和服务发现功能结合RxJava,引用 rx 库请自行在项目依赖 RxJava2**
 
