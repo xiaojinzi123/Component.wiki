@@ -1,4 +1,3 @@
-
 ## 前言
 
 其实这块功能不应该出现的, 但是我看大部分人很喜欢这么使用去获取 `Fragment`, 而通过 `SPI` 的方式去获取 `Fragment` 确实有点麻烦, 所以这里对获取 `Fragment` 的方式做了一个简化, 当然你还是可以通过 `SPI` 去获取. 但是这里提供了一种更为简单的获取方式, 我这里和大家一样把它称为 `路由 Fragment` 但是大家要注意, 这里的 `路由 Fragment` 其实就是获取 `Fragment` 的一种方式, 包括 `ARouter` 也是一样.
@@ -10,6 +9,7 @@
 使用 `@FragmentAnno` 去标记你的 `Fragment`. 
 
 `@FragmentAnno` 有两个属性：
+
 - value() 表示 `Fragment` 的唯一标记
 - singleTon() 表示这个 `Fragment` 是否是单例的, 默认是 false
 
@@ -24,7 +24,7 @@ public class Test1Fragment extends Fragment {
 
 框架也支持 `Android` 默认推荐的创建 `Fragment` 的方式(静态的 newInstance 方法)：
 
-```
+```java
 public class Test2Fragment extends Fragment {
 
     @FragmentAnno("test2Fragment")
@@ -38,7 +38,28 @@ public class Test2Fragment extends Fragment {
 
 }
 ```
- 
+
+Kotlin 的写法要注意, 下面展示了 Kotlin 的标记类和方法的代码. 两个可以同时存在, 名字不同即可
+
+**特别注意**：@FragmentAnno 在 Kotlin 标记在方法上的时候, 不能使用 `@JvmStatic` 注解
+
+```kotlin
+@FragmentAnno(value = ["component2.test1Fragment1"])
+class Test1Fragment : Fragment() {
+    companion object {
+      	// @JvmStatic 注解驱动器会报错, 提示名字已经存在. 请不要使用这个 @JvmStatic 注解
+        @FragmentAnno("component2.test1Fragment2")
+        fun newInstance(bundle: Bundle): Test1Fragment {
+            val f = Test1Fragment()
+            f.arguments = bundle
+            return f
+        }
+    }
+}
+```
+
+
+
 ### 获取目标 `Fragment`
 
 ```
