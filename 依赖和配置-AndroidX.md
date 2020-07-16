@@ -24,11 +24,17 @@ maven { url 'https://jitpack.io' }
 在基础业务模块 `BaseModule` 或者每一个业务模块中添加依赖：
 
 ```java
+// 最低支持 java7
 api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx'
+// 最低支持 java8 的版本
+// api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx-java8'
 ```
 或者 RxJava2的实现
 ```java
+// 最低支持 java7
 api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
+// 最低支持 java8 的版本
+// api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx-java8'
 api io.reactivex.rxjava2:rxjava:<2.x.x> // <2.x.x> 是你想用的 RxJava2 的版本号
 ```
 **rx版本可以轻易的让你的路由和服务发现功能结合RxJava,引用 rx 库请自行在项目依赖 RxJava2**
