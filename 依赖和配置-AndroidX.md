@@ -21,7 +21,7 @@
 maven { url 'https://jitpack.io' }
 ```
 
-在基础业务模块 `BaseModule` 或者每一个业务模块中添加依赖(下面的两者选取一个)：
+在基础业务模块 `BaseModule` 或者每一个业务模块中添加依赖 (java7 或者  java8 选择其一)
 
 ```java
 // 最低支持 java7 的版本
@@ -30,14 +30,14 @@ api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx'
 api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx-java8'
 ```
 
-或者 RxJava2的实现
+或者 RxJava2的实现 (java7 或者  java8 选择其一)
 
 ```java
 // 最低支持 java7 的版本
 api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
 // 最低支持 java8 的版本
 api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx-java8'
-// 必须在项目中依赖
+// 如果你使用的是 RxJava 的版本, 则必须在项目中依赖一个 RxJava, 否则运行时崩溃
 api io.reactivex.rxjava2:rxjava:<2.x.x> // <2.x.x> 是你想用的 RxJava2 的版本号
 ```
 
@@ -66,7 +66,7 @@ defaultConfig {
 
 [点我配置,您也可以跳过本步骤](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
 
-### 每个业务组件中添加注解驱动器
+### 每个业务组件中添加注解驱动器 (java7 或者  java8 选择其一)
 
 ```java
 // 最低支持 java7 的版本
@@ -151,7 +151,7 @@ if (BuildConfig.DEBUG) {
 如果你上一步 `optimizeInit(true)` 传入的是 true, 
 那么你必须配置此 `Gradle` 插件
 
-在工程级别的 build.gradle 中添加 classpath
+在工程级别的 build.gradle 中添加 classpath (java7 或者  java8 选择其一)
 
 ```gradle
 // 最低支持 java7 的版本
