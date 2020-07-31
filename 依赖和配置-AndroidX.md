@@ -21,22 +21,26 @@
 maven { url 'https://jitpack.io' }
 ```
 
-在基础业务模块 `BaseModule` 或者每一个业务模块中添加依赖：
+在基础业务模块 `BaseModule` 或者每一个业务模块中添加依赖(下面的两者选取一个)：
 
 ```java
-// 最低支持 java7
+// 最低支持 java7 的版本
 api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx'
 // 最低支持 java8 的版本
-// api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx-java8'
+api 'com.github.xiaojinzi123.Component:component-impl:<version>-androidx-java8'
 ```
+
 或者 RxJava2的实现
+
 ```java
-// 最低支持 java7
+// 最低支持 java7 的版本
 api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx'
 // 最低支持 java8 的版本
-// api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx-java8'
+api 'com.github.xiaojinzi123.Component:component-impl-rx:<version>-androidx-java8'
+// 必须在项目中依赖
 api io.reactivex.rxjava2:rxjava:<2.x.x> // <2.x.x> 是你想用的 RxJava2 的版本号
 ```
+
 **rx版本可以轻易的让你的路由和服务发现功能结合RxJava,引用 rx 库请自行在项目依赖 RxJava2**
 
 ## 配置每一个业务组件(包括`app`)
@@ -65,9 +69,13 @@ defaultConfig {
 ### 每个业务组件中添加注解驱动器
 
 ```java
+// 最低支持 java7 的版本
 annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
+// 最低支持 java8 的版本
+annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx-java8"
 // 如果是 kotlin 模块请使用如下的代码
 // kapt "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
+// kapt "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx-java8"
 ```
 
 ## 壳工程 `App` 的 `Application` 配置如下
@@ -145,8 +153,11 @@ if (BuildConfig.DEBUG) {
 
 在工程级别的 build.gradle 中添加 classpath
 
-```
+```gradle
+// 最低支持 java7 的版本
 classpath "com.github.xiaojinzi123.Component:component-plugin:<version>-androidx"
+// 最低支持 java8 的版本
+classpath "com.github.xiaojinzi123.Component:component-plugin:<version>-androidx-java8"
 ```
 
 在壳工程 app 的 builde.gradle 中配置插件 
