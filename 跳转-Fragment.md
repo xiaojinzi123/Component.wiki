@@ -2,6 +2,8 @@
 
 其实这块功能不应该出现的, 但是我看大部分人很喜欢这么使用去获取 `Fragment`, 而通过 `SPI` 的方式去获取 `Fragment` 确实有点麻烦, 所以这里对获取 `Fragment` 的方式做了一个简化, 当然你还是可以通过 `SPI` 去获取. 但是这里提供了一种更为简单的获取方式, 我这里和大家一样把它称为 `路由 Fragment` 但是大家要注意, 这里的 `路由 Fragment` 其实就是获取 `Fragment` 的一种方式, 包括 `ARouter` 也是一样.
 
+如果你想要和正常跳转 Activity 一样跳转 Fragment, 不妨看看 [单Activity多Fragment](https://github.com/xiaojinzi123/Component/wiki/%E5%8D%95-Activity-%E5%A4%9A-Fragment)
+
 ## 使用
 
 ### 标记你的 `Fragment`
