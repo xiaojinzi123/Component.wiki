@@ -66,12 +66,14 @@ defaultConfig {
 
 [点我配置,您也可以跳过本步骤](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
 
-### 每个业务组件中添加注解驱动器 (java7 或者  java8 选择其一)
+### 每个业务组件中添加注解驱动器 (java7 或者 java8 选择其一)
+
+**请格外注意, 如果你的 build.gradle 配置文件中配置了 apply plugin: 'kotlin-android' 下面的注解驱动器请使用 kapt**
 
 ```java
-// 最低支持 java7 的版本
+// 支持 java7+ 的版本
 annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
-// 最低支持 java8 的版本
+// 支持 java8+ 的版本
 annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx-java8"
 // 如果是 kotlin 模块请使用如下的代码
 // kapt "com.github.xiaojinzi123.Component:component-compiler:<version>-androidx"
