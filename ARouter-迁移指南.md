@@ -14,6 +14,8 @@
       // 特殊需求：java8、AndroidX、kotlin、手动注册模块、手动加载模块，请参考进阶部分
       api 'com.github.xiaojinzi123.Component:component-impl:<version>'
       annotationProcessor "com.github.xiaojinzi123.Component:component-compiler:<version>"
+      // kotlin 请使用 kapt
+      // kapt "com.github.xiaojinzi123.Component:component-compiler:<version>"
     }
     android {
         defaultConfig {
