@@ -137,7 +137,7 @@
         protected void onCreate(Bundle savedInstanceState) {
             super.onCreate(savedInstanceState);
             Components.inject(this);
-            // ARouter会自动对字段进行赋值，无需主动获取
+            // Component 会自动对字段进行赋值，无需主动获取
             Log.d("param", age + boy);
         }
     }
