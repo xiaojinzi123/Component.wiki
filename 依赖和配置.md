@@ -56,7 +56,7 @@ defaultConfig {
         javaCompileOptions {
             annotationProcessorOptions {
                 // 配置业务模块的模块名称
-                arguments = ["HOST": "这里替换成你起的模块名"]
+                arguments += ["HOST": "这里替换成你起的模块名"]
             }
         }
     }
