@@ -28,4 +28,4 @@
   - [ARouter 迁移指南](https://github.com/xiaojinzi123/Component/wiki/ARouter-%E8%BF%81%E7%A7%BB%E6%8C%87%E5%8D%97)
 - 设计文档
   - [基本介绍和架构介绍](https://github.com/xiaojinzi123/Component/wiki/%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D%E5%92%8C%E6%9E%B6%E6%9E%84%E4%BB%8B%E7%BB%8D)
-  - [名词解释](
+  - [名词解释](https://github.com/xiaojinzi123/Component/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
