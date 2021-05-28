@@ -1,8 +1,7 @@
 ## 目录
 
 - 配置
-  - [`AndroidX` 配置](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE-AndroidX)
-  - [`非 AndroidX` 配置](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE)
+  - [依赖配置](https://github.com/xiaojinzi123/Component/wiki/%E4%BE%9D%E8%B5%96%E5%92%8C%E9%85%8D%E7%BD%AE)
   - [最简单的 `Hello World`](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%BB%E9%A1%B5)
 - 模块及相关注解
   - [Activity 路由：`@RouterAnno`](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-%E6%B3%A8%E8%A7%A3)
