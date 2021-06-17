@@ -12,6 +12,7 @@
 - 路由跳转
   - [发起普通跳转](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E4%BD%BF%E7%94%A8%E4%BB%A3%E7%A0%81%E8%B7%B3%E8%BD%AC)
   - [用`RouterApi`发起跳转（类似 Retrofit）](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E6%8E%A5%E5%8F%A3%E8%B7%AF%E7%94%B1%E7%9A%84%E6%96%B9%E5%BC%8F)
+  - [RouterApi For RxJava](https://github.com/xiaojinzi123/Component/wiki/RouterApi-for-RxJava)
   - [用`IntentProxy`发起跳转（针对小部件、通知等）](https://github.com/xiaojinzi123/Component/wiki/ProxyIntent)
   - [外部链接跳转](https://github.com/xiaojinzi123/Component/wiki/App-%E5%A4%96%E9%83%A8%E9%93%BE%E6%8E%A5%E8%B7%B3%E8%BD%AC)
   - [跳转动画](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-%E5%8A%A8%E7%94%BB)
