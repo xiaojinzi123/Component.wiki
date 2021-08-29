@@ -8,8 +8,8 @@
 - 路由
   - [Activity 路由：`@RouterAnno`](https://github.com/xiaojinzi123/Component/wiki/RouterAnno-%E6%B3%A8%E8%A7%A3)
   - [Fragment 路由：`@FragmentAnno`](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%B3%E8%BD%AC-Fragment)
-  - [拦截器：`@GlobalInterceptor`、`@Interceptor`](https://github.com/xiaojinzi123/Component/wiki/%E6%8B%A6%E6%88%AA%E5%99%A8)
   - [服务发现：`@ServiceAnno`](https://github.com/xiaojinzi123/Component/wiki/%E8%B7%A8%E6%A8%A1%E5%9D%97%E6%9C%8D%E5%8A%A1%E8%B0%83%E7%94%A8)
+  - [拦截器：`@GlobalInterceptor`、`@Interceptor`](https://github.com/xiaojinzi123/Component/wiki/%E6%8B%A6%E6%88%AA%E5%99%A8)
   - [业务组件的生命周期：`@ModuleAppAnno`](https://github.com/xiaojinzi123/Component/wiki/%E4%B8%9A%E5%8A%A1%E7%BB%84%E4%BB%B6%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
   - [所有注解说明](https://github.com/xiaojinzi123/Component/wiki/%E6%89%80%E6%9C%89%E6%B3%A8%E8%A7%A3%E8%AF%B4%E6%98%8E)
 
