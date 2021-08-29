@@ -3,7 +3,7 @@
 - [youtube资源](https://youtu.be/NYfScq6BhDY)
 - [bilibili资源](https://www.bilibili.com/video/av55297270/)
 
-## RouterAnno
+## @RouterAnno
 
 这个注解功能是标记一个可路由的界面或者方法,不懂没关系,直接看下面的范例<br/>
 首先看下注解中有什么
