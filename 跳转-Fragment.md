@@ -17,10 +17,10 @@
 
 比如下面这样：
 
-```
+```java
 @FragmentAnno("test1Fragment")
 public class Test1Fragment extends Fragment {
-       // xxxxxxx
+    // xxxxxxx
 }
 ```
 
@@ -64,7 +64,7 @@ class Test1Fragment : Fragment() {
 
 ### 获取目标 `Fragment`
 
-```
+```java
 // 注意这个地方可能返回 null 的, 可能有两种情况：
 // 1. 唯一标记你填写错了, 当然这个可以 debug 的时候就可以发现, 没啥问题
 // 2. 对应的模块压根没有加载, 这时候你虽然参数是对的, 但是还是获取不到的
@@ -74,7 +74,7 @@ Fragment fragment = Router.with("testFragment").navigate();
 
 如果你依赖的是 rx 版本的, 那么你可以如下使用 
 
-```
+```java
 RxRouter.with("test1Fragment")
         .call()
         .subscribe(fragment -> {
@@ -84,7 +84,7 @@ RxRouter.with("test1Fragment")
 
 产生的错误框架自动帮您忽略了, 如果你想要处理错误, 订阅的时候, 传入错误处理的回调即可, 比如：
 
-```
+```java
 Dispose dispose = RxRouter.with("test1Fragment")
         .call()
         .subscribe(fragment -> {
