@@ -10,6 +10,9 @@
 
 ```java
 @RouterAnno(
+    // regex 优先级高于 scheme+host+path 当 regex 没有设置, 就会采用 scheme+host+path
+    regex = "这里写你的 url 的正则表达式"
+    scheme = "http",
     host = "component1",
     path = "test",
     // 拦截器的 class 数组
